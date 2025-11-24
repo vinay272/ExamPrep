@@ -1,0 +1,19 @@
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 0 0 10px #fff;
+}
+
+button:hover {
+  transform: scale(1.02);
+  background: linear-gradient(135deg, #38f9d7, #43e97b) !important;
+}
